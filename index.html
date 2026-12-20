@@ -60,6 +60,7 @@ button {
   font-size: 17px;
   cursor: pointer;
   margin: 15px;
+  transition: 0.3s;
 }
 
 button:hover {
@@ -73,7 +74,7 @@ button:hover {
   border-radius: 25px;
   max-width: 650px;
   width: 90%;
-  margin: 20px;
+  margin: 20px auto;
   box-shadow: 0 8px 25px #d99ab044;
 }
 
@@ -81,15 +82,60 @@ button:hover {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: center;
+  gap: 15px;
+  max-width: 900px;
+  width: 100%;
+  margin: 20px auto;
 }
 
 .gallery img {
-  width: 220px;
-  height: 260px;
+  width: 190px;
+  height: 230px;
   object-fit: cover;
   border-radius: 20px;
-  margin: 12px;
   box-shadow: 0 5px 15px #0002;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.04);
+}
+
+/* Final pictures together */
+
+.memory-section {
+  background: linear-gradient(135deg,#fff0f5,#ffe0ec);
+  gap: 15px;
+}
+
+.memory-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  width: 100%;
+  max-width: 750px;
+  margin: 15px auto;
+}
+
+.memory-photo img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px #0002;
+  transition: transform 0.3s;
+}
+
+.memory-photo img:hover {
+  transform: scale(1.04);
+}
+
+.memory-message {
+  font-weight: bold;
+  color: #c94f83;
 }
 
 .heart {
@@ -97,6 +143,7 @@ button:hover {
   bottom: -30px;
   animation: float 7s linear infinite;
   pointer-events: none;
+  z-index: 10;
 }
 
 @keyframes float {
@@ -110,121 +157,210 @@ footer {
   padding: 30px;
   background: #fbd3e3;
 }
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+
+  section {
+    padding: 50px 15px;
+  }
+
+  h1 {
+    font-size: 35px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 17px;
+  }
+
+  .card {
+    width: 95%;
+    padding: 22px;
+  }
+
+  .gallery img {
+    width: 140px;
+    height: 180px;
+  }
+
+  .memory-photo img {
+    width: 150px;
+    height: 190px;
+  }
+
+}
 </style>
 </head>
 
 <body>
 
+<!-- Welcome Section -->
+
 <section class="hero">
   <div>🎀 ✨ 💗 ✨ 🎀</div>
+
   <h1>Hey Amaluuu!</h1>
+
   <h2>A little surprise for youuuuu ❤️</h2>
+
   <p>
   If I had to choose my favourite people all over again,
-    I would still choose you. Some bonds are too special to explain, 
-    and ours is one of them. You're irreplaceable, 
+    I would still choose you. Some bonds are too special to explain,
+    and ours is one of them. You're irreplaceable,
     unforgettable and truly one of a kind. 💗
   </p>
+
   <button onclick="document.getElementById('story').scrollIntoView()">
     Open Your Surprise 💌
   </button>
 </section>
 
+
+<!-- Friendship Story Section -->
+
 <section id="story">
+
   <h1>Our Friendship 📖</h1>
 
   <div class="card">
-    <h2> The Unexpected Beginning   </h2>
+    <h2> The Unexpected Beginning </h2>
+
     <p>
       Every beautiful friendship has a beginning.
-      I never thought our friendship would last this long and become such a beautiful part of my life. 
-    What started as something ordinary turned into a bond I never want to lose.
+      I never thought our friendship would last this long and become such a beautiful part of my life.
+      What started as something ordinary turned into a bond I never want to lose.
       Never expected this friendship to mean so much! 🥹❤️
     </p>
   </div>
+
   <div class="card">
-    <h2> Maranamana polambals   </h2>
+    <h2> Maranamana polambals </h2>
+
     <p>
-       maari maari apdi polambuvom polamburadhukku award kudutha adhu namakku dha.enku nee unku naa nu mari mari polambi mari mari advice 
+       maari maari apdi polambuvom polamburadhukku award kudutha adhu namakku dha.enku nee unku naa nu mari mari polambi mari mari advice
       pannitu last la rendu perum depression ku poie apdi ipdinu last la mudivukku varum.ipolam adhu rombha sagajama aagiruchii palagi poiruchii...😁😅
     </p>
   </div>
+
   <div class="card">
     <h2>Adhu oru kaalam</h2>
+
     <p>
-    neee naa gold visaniya nu onna suththittu irrundhom apolam canteen ye kadhi nu irrundhom college la ye nambha dha 
+    neee naa gold visaniya nu onna suththittu irrundhom apolam canteen ye kadhi nu irrundhom college la ye nambha dha
       bekku maari suththittu irrupom ana rombha happy ya irrupom ipo andha days lam konjoo miss pandraa...❤️‍🩹😢
     </p>
   </div>
+
   <div class="card">
     <h2>Our Daily Dose of Chaos </h2>
+
     <p>
-     Our friendship is basically 50% laughing, 30% polambifying, 
+     Our friendship is basically 50% laughing, 30% polambifying,
     10% teasing each other and 10% random nonsense! 😂 Endless complaints, silly talks and non-stop conversations...
       How can I ever get bored of this friendship? 🫶
     </p>
   </div>
+
   <div class="card">
     <h2>Exam sothanaigal</h2>
+
     <p>
      Exam varumbothu tension, padikka ukkantha distractions,
-      last-minute syllabus completion and after-exam discussions 
+      last-minute syllabus completion and after-exam discussions
       about everything except what we actually studied! 😂
       Somehow, we manage to turn every exam into another unforgettable memory.
       May our exam alaparai continue forever! 📚🤣
     </p>
   </div>
-</section>
+
   <div class="card">
     <h2> Outing plan sothanaigal</h2>
+
     <p>
-     nambhalum oru oru time um plan lam nalla poduvom 2 to 3 days ukkandhu plan laye whole chennai yum suththirum 
+     nambhalum oru oru time um plan lam nalla poduvom 2 to 3 days ukkandhu plan laye whole chennai yum suththirum
       nambha dha map ah kandupudicha mathiri route uh traffic uh nu ellamey paathu rombha serious ah pesi plan lam panni
       kadaisila edhavadhu aagi mooditu ukkandhurupom...nottinnu poirum...😹
     </p>
   </div>
+
   <div class="card">
     <h2>You deserve moree</h2>
+
     <p>
-     past la stuck aagirama move on aagu unnoda weakness ah adhu irrukavey kudathu inu strong ah aaganum 
+     past la stuck aagirama move on aagu unnoda weakness ah adhu irrukavey kudathu inu strong ah aaganum
     </p>
   </div>
+
 </section>
+
+
+<!-- Memories Gallery -->
+
 <section>
+
   <h1>Our Memories 📸</h1>
+
   <p>Nambha photos alaparaigal</p>
 
   <div class="gallery">
+
     <img src="villan.jpeg" alt="villain look">
+
     <img src="remo look.jpeg" alt="Remo look">
+
     <img src="angry.jpeg" alt="Moraikuriyaa">
+
     <img src="mottai look.jpeg" alt="mass look">
+
   </div>
+
   <p>More memories, more laughter, more stories! ❤️</p>
+
 </section>
 
+
+<!-- Special Friendship Message -->
+
 <section>
+
   <div class="card">
+
     <h1>A Little Message 💌</h1>
+
     <p>
       Dear Amaluuu,
       <br><br>
+
       Naa yepo yepolam down ah irrukano apolam nee dhaa sirikka vaikuraa,enna pandradhunu theriyama irrukura
       time la nee dha oru kolandhai ku solra mathiri porumaiya solli tharaa.yena help kettalum yosikama no sollama pannuva.
       Anyhow unku theriyuma theriyadha theriyala ipo enkunu frd ellamey naa share pandradhunu adhu nee mattum dhaa.Thank you for always being there for me.
+
       <br><br>
-     You're not just another person in my life, 
-      you're someone different from everyone else. 
+
+     You're not just another person in my life,
+      you're someone different from everyone else.
+
       <br><br>
-      Never stop being that one person who holds a special place in my life. 
+
+      Never stop being that one person who holds a special place in my life.
       Always be my irreplaceable Amaluuu! 🫶💗
       ❤️
     </p>
+
   </div>
+
 </section>
 
+
 <!-- Our First Picture Together -->
+
 <section class="memory-section">
+
     <h2>Finally, A Picture Together! 🥹❤️</h2>
 
     <p>
@@ -233,46 +369,75 @@ footer {
     </p>
 
     <div class="memory-photo">
-        <img src="1.jpeg" alt="1st photo idhan ana unkitta illa adhunala nee photo ve edukala nu sollita mental">
+
+        <img src="1.jpeg" alt="1st photo idhan ana unkitta illa adhunala nee photo ve edukala nu sollita">
+
         <img src="2.jpeg" alt="nice la">
+
         <img src="3.jpeg" alt="selfie with celebrity">
+
     </div>
 
     <p class="memory-message">
         One picture, countless memories, and a friendship
         I never want to lose! 💗
     </p>
+
 </section>
+
+
+<!-- Birthday Wishes -->
 
 <section>
+
   <h1>Finallyyyyyyyy</h1>
-  <h2> HAPPYYYYYYYYYYYYYY BIRTHDAYYYYYYYYYY AMALUUUUUUUUUUUUUUUUUUUUUUU</h2>
+
+  <h2>
+    HAPPYYYYYYYYYYYYYY BIRTHDAYYYYYYYYYY AMALUUUUUUUUUUUUUUUUUUUUUUU
+  </h2>
+
   <p>keep enjoying the life</p>
-  <h1><p>
-  Why should only couples say "I LOVE YOU"? 🥹
-  Friends have love too, and ours is called ANBU! ❤️
-  Love you so much, Amaluuuu! 🫂💕
-</p></h1>
+
+  <h2>
+    Why should only couples say "I LOVE YOU"? 🥹
+    Friends have love too, and ours is called ANBU! ❤️
+    Love you so much, Amaluuuu! 🫂💕
+  </h2>
+
   <p>Made specially for you ❤️</p>
+
 </section>
 
+
 <footer>
+
   <p>Made with love, just for Amaluuu 💗</p>
+
 </footer>
 
+
 <script>
+
 function createHeart() {
+
   const heart = document.createElement("div");
+
   heart.className = "heart";
+
   heart.innerHTML = "💗";
+
   heart.style.left = Math.random() * 100 + "vw";
+
   heart.style.fontSize = "20px";
+
   document.body.appendChild(heart);
 
   setTimeout(() => heart.remove(), 7000);
+
 }
 
 setInterval(createHeart, 700);
+
 </script>
 
 </body>
